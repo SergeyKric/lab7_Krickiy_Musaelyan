@@ -1,0 +1,15 @@
+.vs/
+**/.vs/
+.vscode/
+**/.vscode/
+**/.env
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+**/.venv/
+venv/
+instance/
+*.db
+*.sqlite

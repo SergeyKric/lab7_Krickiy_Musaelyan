@@ -1,0 +1,13 @@
+Flask==3.0.*
+mongoengine==0.29.*
+pymongo==4.7.*
+python-dotenv==1.0.*
+marshmallow==3.21.*
+PyJWT==2.10.*
+bcrypt==4.2.*
+requests==2.32.*
+email-validator==2.2.*
+apispec[marshmallow]==6.6.*
+flask-swagger-ui==4.11.*
+redis==5.0.*
+minio==7.2.*
